@@ -1,0 +1,1 @@
+Main.java can be found in the src folder. If you run it, it will reveal a full 14x18 Minesweeper game with 40 mines.
